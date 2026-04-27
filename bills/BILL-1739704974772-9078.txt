@@ -1,0 +1,9 @@
+Bill Number: BILL-1739704974772-9078
+Customer Name: Prasanna Thota
+Customer Phone: 08247627377
+Customer Address: 12-190, Gopalapuram
+Rajahmundry
+Total: 90950.0
+Items:
+Laptos - Qty: 1, Price: 100000.0, Total: 90000.0
+SmartPhone - Qty: 1, Price: 1000.0, Total: 950.0

@@ -1,0 +1,14 @@
+Bill Number: BILL-1739700183873-2498
+Customer Name: Prasanna Thota
+Customer Phone: 08247627377
+Customer Address: 12-190, Gopalapuram
+Rajahmundry
+
+Items:
+Laptos - Qty: 1, Price: ₹100000.0, Total: ₹90000.0
+SmartPhone - Qty: 1, Price: ₹1000.0, Total: ₹950.0
+Chips - Qty: 1, Price: ₹100.0, Total: ₹95.0
+Atta(Wheat Flour) - Qty: 1, Price: ₹100.0, Total: ₹90.0
+
+Grand Total: ₹91135.0
+Thank you for your purchase!

@@ -1,0 +1,238 @@
+/* EmployeeForm.css (Modern Update) */
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --accent-color: #2980b9;
+    --error-color: #e74c3c;
+    --success-color: #2ecc71;
+    --background-light: #f8f9fa;
+    --border-radius: 10px;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  
+ /* EmployeeForm.css - Fix Modal Positioning */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw; /* Use viewport units */
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Higher z-index to overcome any conflicts */
+}
+
+.modal-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh; /* Prevent overflow */
+  overflow-y: auto; /* Enable scrolling for long forms */
+  position: relative;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Add this to ensure modal is on top of everything */
+.ReactModal__Overlay {
+  z-index: 10000;
+}
+  
+  @keyframes modalSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive adjustments */
+  @media (max-height: 60px) {
+    .modal {
+      align-items: flex-start;
+    }
+  }
+  
+  .form-title {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 2.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+  }
+  
+  .form-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--secondary-color);
+    border-radius: 2px;
+  }
+  
+  .form-grid {
+    gap: 1.8rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+  
+  .form-group {
+    margin-bottom: 1.2rem;
+  }
+  
+  .form-group label {
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+  
+  .form-input {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 0.9rem 1.2rem;
+    font-size: 1rem;
+    transition: var(--transition);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  }
+  
+  .form-input:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 4px 6px rgba(52, 152, 219, 0.15);
+    outline: 2px solid rgba(52, 152, 219, 0.2);
+  }
+  
+  .form-input::placeholder {
+    color: #95a5a6;
+    opacity: 0.8;
+  }
+  
+  /* Enhanced Error States */
+  .error .form-input {
+    border-color: var(--error-color);
+    padding-right: 2.5rem;
+    background: #fff6f6;
+  }
+  
+  .error-message {
+    color: var(--error-color);
+    font-size: 0.85rem;
+    margin-top: 0.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .error-message::before {
+    content: '⚠️';
+    font-size: 0.9rem;
+  }
+  
+  /* Improved Select Input */
+  select.form-input {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232c3e50' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+  }
+  
+  /* Modern Button Styles */
+  .submit-button {
+    background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+    border-radius: 8px;
+    padding: 1.1rem 2rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 6px rgba(52, 152, 219, 0.2);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .submit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(52, 152, 219, 0.25);
+  }
+  
+  .submit-button::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      120deg,
+      transparent,
+      rgba(255, 255, 255, 0.3),
+      transparent
+    );
+    transition: var(--transition);
+  }
+  
+  .submit-button:hover::after {
+    left: 100%;
+  }
+  
+  /* Password Field Styling */
+  input[type="password"].form-input {
+    letter-spacing: 0.1em;
+    font-family: 'Courier New', monospace;
+  }
+  
+  /* Date Input Styling */
+  input[type="date"].form-input {
+    position: relative;
+  }
+  
+  input[type="date"].form-input::-webkit-calendar-picker-indicator {
+    opacity: 0.6;
+    cursor: pointer;
+    transition: var(--transition);
+  }
+  
+  input[type="date"].form-input:hover::-webkit-calendar-picker-indicator {
+    opacity: 1;
+  }
+  
+  /* Disabled State */
+  .form-input:disabled {
+    background: #f0f0f0;
+    cursor: not-allowed;
+    opacity: 0.8;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .modal-content {
+      padding: 1.8rem;
+      margin: 1rem;
+    }
+    
+    .form-title {
+      font-size: 1.5rem;
+    }
+    
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-3px); }
+    100% { transform: translateY(0); }
+  }

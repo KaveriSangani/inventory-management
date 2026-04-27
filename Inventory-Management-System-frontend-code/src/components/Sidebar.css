@@ -1,0 +1,169 @@
+/* Sidebar.css */
+.sidebar {
+    background-color: #1b5a5e !important; /* Sidebar background color */
+    color: white; /* Text color */
+    margin-top: 65px;
+    width: 70px; /* Fixed width for the sidebar */
+    height: calc(100vh - 70px);
+    padding: 1rem; /* Padding around the content */
+    position: fixed; /* Fixed position on the left */
+    top: 70px; /* Align to the top */
+    left: 0; /* Align to the left */
+    z-index: 999; /* Ensure it's below the navbar */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+/* Remove overflow property to prevent scrolling */
+.sidebar ul {
+    list-style: none; /* Remove default list styles */
+    padding: 0; /* Remove padding */
+    margin: 0; /* Remove margin */
+}
+
+.sidebar li {
+    padding: 1rem; /* Padding for each menu item */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background 0.3s, color 0.3s; /* Smooth transition for hover effects */
+}
+
+.sidebar li:hover {
+    background-color: rgba(255, 255, 255, 0.1); /* Light hover effect */
+}
+
+.sidebar li.active {
+    background-color: rgba(255, 255, 255, 0.2); /* Active item background */
+    font-weight: bold; /* Bold text for active item */
+}
+
+.sidebar li:not(.active):hover {
+    color: #e0e0e0; /* Change text color on hover for non-active items */
+}
+
+/* Optional: Add a logo or title at the top */
+.sidebar h2 {
+    margin-bottom: 1rem; /* Space below the title */
+    font-size: 1.5rem; /* Title font size */
+    text-align: center; /* Center the title */
+    color: #ffffff; /* Title color */
+}
+
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7); /* Darker overlay */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    overflow-y: auto; /* Enable scrolling for long content */
+  }
+  
+  .modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%; /* More responsive width */
+    max-width: 800px; /* Increased maximum width */
+    position: relative;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    max-height: 90vh; /* Limit height */
+    overflow-y: auto; /* Add scroll for overflow */
+  }
+  
+  /* Bill Header Styling */
+  .bill-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+  }
+  
+  /* Table Styling Inside Modal */
+  .items-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    table-layout: fixed; /* Consistent column widths */
+  }
+  
+  .items-table th,
+  .items-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    vertical-align: top;
+    white-space: nowrap; /* Prevent text wrapping */
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .items-table th {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: 600;
+  }
+  
+  /* Column Widths in Modal Table */
+  .items-table th:nth-child(1) { width: 40%; } /* Product Name */
+  .items-table th:nth-child(2) { width: 15%; } /* Quantity */
+  .items-table th:nth-child(3) { width: 20%; } /* Unit Price */
+  .items-table th:nth-child(4) { width: 25%; } /* Total */
+  
+  /* Close Button Styling */
+  .close-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #666;
+    transition: color 0.3s;
+  }
+  
+  .close-button:hover {
+    color: #333;
+  }
+  
+  /* Customer Info Styling */
+  .customer-info {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 15px 0;
+  }
+  
+  /* Total Section Styling */
+  .total-section {
+    text-align: right;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 2px solid #eee;
+    font-size: 1.1em;
+    font-weight: bold;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .modal-content {
+      width: 95%;
+      padding: 20px;
+    }
+    
+    .items-table {
+      display: block;
+      overflow-x: auto;
+    }
+    
+    .items-table th,
+    .items-table td {
+      white-space: normal;
+      padding: 8px;
+    }
+  }

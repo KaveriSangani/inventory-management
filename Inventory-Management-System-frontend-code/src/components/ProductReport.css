@@ -1,0 +1,124 @@
+/* ProductReport.css */
+.modal-content {
+  background: #ffffff;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 1200px;
+  max-height: 90vh;
+  overflow: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* Enhanced shadow for depth */
+  padding: 1.5rem; /* Add padding for better spacing */
+  transition: transform 0.3s ease; /* Smooth transition for opening */
+}
+
+.modal-header {
+  padding: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fafc;
+}
+
+.modal-header h2 {
+  margin: 0; /* Remove default margin */
+  font-size: 1.5rem; /* Increase font size for better visibility */
+  color: #002f6c; /* Darker color for the title */
+}
+
+.close-button {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #dc2626; /* Red color for close button */
+  transition: color 0.3s ease; /* Smooth transition for hover */
+}
+
+.close-button:hover {
+  color: #b91c1c; /* Darker red on hover */
+}
+
+.table-container {
+  padding: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+th, td {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background: #f3f4f6;
+  font-weight: 600;
+  color: #4b5563;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Profit/Loss Coloring */
+.profit-row {
+  background-color: #e6ffed; /* Light green for profit */
+}
+
+.loss-row {
+  background-color: #ffe6e6; /* Light red for loss */
+}
+
+.profit {
+  color: #059669;
+  font-weight: 500;
+}
+
+.loss {
+  color: #dc2626;
+  font-weight: 500;
+}
+
+/* Loading & Error States */
+.loading {
+  padding: 2rem;
+  text-align: center;
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+.error {
+  padding: 1.5rem;
+  margin: 1rem;
+  background: #fee2e2;
+  color: #dc2626;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .modal-content {
+    width: 95%;
+    max-width: 100%;
+  }
+  
+  th, td {
+    padding: 0.75rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* Add a fade-in effect for the modal */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-overlay {
+  animation: fadeIn 0.3s ease; /* Apply fade-in animation */
+}

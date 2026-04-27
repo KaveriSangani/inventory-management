@@ -1,0 +1,50 @@
+/* VerifyEmailSent.css */
+.verify-email-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('/assests/images/successpoper.jpg'); /* Update with your image path */
+    background-size: cover; /* Cover the entire container */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat; /* Prevent repeating the image */
+}
+
+.verify-email-box {
+    background-color: rgba(243, 215, 237, 0.9); /* Box background color with slight transparency */
+    padding: 2rem; /* Padding inside the box */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    width: 100%;
+    max-width: 400px; /* Max width for the box */
+    text-align: center; /* Center text */
+}
+
+.verify-email-title {
+    color: rgb(71, 70, 70); /* Title text color */
+    font-size: 2rem; /* Title font size */
+    margin-bottom: 1rem; /* Space below the title */
+}
+
+.verify-email-message {
+    color: rgb(119, 117, 117); /* Message text color */
+    font-size: 1rem; /* Message font size */
+    margin-bottom: 1.5rem; /* Space below the message */
+}
+
+.verify-email-link {
+    color: rgb(94, 93, 93); /* Link text color */
+    font-weight: bold; /* Bold link */
+    text-decoration: underline; /* Underline link */
+    transition: color 0.3s ease; /* Transition for hover effect */
+}
+
+.verify-email-link:hover {
+    color: #3cbd09; /* Lighter color on hover */
+}
+
+/* Optional: Style for icons */
+.verify-email-message i {
+    margin-right: 0.5rem; /* Space between icon and text */
+    color: rgb(69, 71, 69); /* Icon color */
+}

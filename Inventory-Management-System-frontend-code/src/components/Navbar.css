@@ -1,0 +1,225 @@
+/* Navbar.css */
+/* Navbar.css */
+.admin-navbar2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(27, 90, 94); /* Navbar background color */
+  padding: 1rem 2rem; /* Padding for the navbar */
+  color: white; /* Text color */
+  position: fixed; /* Fix the navbar at the top */
+  top: 0; /* Align to the top */
+  width: 100%; /* Full width */
+  height: 70px;
+  z-index: 1000; /* Ensure it appears above other elements */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+.navbar-left {
+  display: flex;
+  align-items: center; /* Center the logo vertically */
+}
+
+.navbar-logo {
+  height: 40px; /* Set the height of the logo */
+  margin-right: 1rem; /* Space between logo and other elements */
+}
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  cursor: pointer; /* Pointer cursor for profile section */
+  margin-right: 1.5rem; /* Space between profile and calculator */
+}
+
+.profile-symbol {
+  background-color: rgba(255, 255, 255, 0.2); /* Background for profile symbol */
+  color: white; /* Profile symbol text color */
+  width: 40px; /* Width of the profile symbol */
+  height: 40px; /* Height of the profile symbol */
+  border-radius: 50%; /* Circular shape */
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center the text */
+  margin-right: 0.5rem; /* Space between symbol and text */
+  font-size: 1.2rem; /* Font size for the symbol */
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column; /* Stack name and role vertically */
+}
+
+.user-name {
+  font-weight: bold; /* Bold user name */
+}
+
+.user-role {
+  font-size: 0.9rem; /* Smaller font size for role */
+}
+
+.calculator-container {
+  position: relative; /* For positioning the calculator modal */
+}
+
+.calculator-icon {
+  background: none; /* No background for the button */
+  border: none; /* No border */
+  color: white; /* Button text color */
+  font-size: 1.5rem; /* Font size for calculator icon */
+  cursor: pointer; /* Pointer cursor for button */
+  margin-right: 1.5rem; /* Space between calculator and logout button */
+}
+
+.calculator-modal {
+  position: absolute; /* Position relative to the calculator container */
+  top: 50px; /* Position below the calculator icon */
+  right: 0; /* Align to the right */
+  background: rgba(255, 255, 255, 0.9); /* Background for calculator modal */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* Shadow for the modal */
+  padding: 1rem; /* Padding inside the modal */
+  z-index: 100; /* Ensure it appears above other elements */
+}
+
+.calculator-display {
+  background: #f0f0f0; /* Light background for display */
+  padding: 1rem; /* Padding for display */
+  border-radius: 5px; /* Rounded corners */
+  margin-bottom: 1rem; /* Space below display */
+  font-size: 1.5rem; /* Font size for display */
+  text-align: right; /* Align text to the right */
+}
+
+.calculator-buttons {
+  display: grid; /* Use grid for calculator buttons */
+  grid-template-columns: repeat(4, 1fr); /* Four buttons per row */
+  gap: 0.5rem; /* Space between buttons */
+}
+
+.calculator-buttons button {
+  padding: 1rem; /* Padding for buttons */
+  background: rgb(27, 90, 94); /* Button background color */
+  color: white; /* Button text color */
+  border: none; /* No border */
+  border-radius: 5px; /* Rounded corners */
+  cursor: pointer; /* Pointer cursor for buttons */
+  transition: background 0.3s; /* Transition for hover effect */
+}
+
+.calculator-buttons button:hover {
+  background: rgb(20, 60, 64); /* Darker shade on hover */
+}
+
+.logout-btn {
+  background: linear-gradient(145deg, #1b5a5e, #16484b)!important; /* Gradient effect */
+  color: (white);
+  margin-right: 60px;
+  /* width: 70px; */
+  border: 2px solid rgba(255, 255, 255, 0.3); /* Subtle transparent border */
+  border-radius: 8px; /* Slightly larger radius */
+  padding: 0.6rem 0.7rem; /* More padding */
+  cursor: pointer;
+  font-weight: 50; /* Bold text */
+  letter-spacing: 0.5px; /* Better letter spacing */
+  transition: all 0.3s ease; /* Transition all properties */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+  text-transform: uppercase; /* Uppercase text */
+  position: relative;
+  overflow: hidden;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 4px; /* Space between icon and text */
+}
+
+.logout-btn:hover {
+  background: linear-gradient(145deg,#fde047, #fde047)!important; /* Darker gradient */
+  transform: translateY(-1px); /* Lift effect */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Enhanced shadow on hover */
+  border-color: rgba(255, 255, 255, 0.5); /* Brighter border on hover */
+}
+
+.logout-btn:active {
+  transform: translateY(0); /* Push effect when clicked */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Optional: Add an icon using pseudo-element */
+.logout-btn::before {
+  content: "→"; /* Or use a font-awesome icon */
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.logout-btn:hover::before {
+  transform: translateX(2px); /* Animate the icon */
+}
+
+/* Add a subtle shine effect */
+.logout-btn::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  transition: all 0.5s ease;
+  transform: rotate(45deg);
+}
+
+.logout-btn:hover::after {
+  left: 150%;
+}
+
+/* Focus state for accessibility */
+.logout-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(27, 90, 94, 0.3);
+}
+
+.profile-modal {
+  position: absolute; /* Position relative to the navbar */
+  top: 60px; /* Position below the navbar */
+  right: 0; /* Align to the right */
+  background: white; /* Background color for modal */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* Shadow for the modal */
+  padding: 1rem; /* Padding inside the modal */
+  z-index: 100; /* Ensure it appears above other elements */
+}
+
+.modal-content {
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between; /* Space between label and value */
+  margin-bottom: 0.5rem; /* Space below each detail item */
+}
+
+.close-btn {
+  background: rgb(27, 90, 94); /* Close button background color */
+  color: white; /* Close button text color */
+  border: none; /* No border */
+  border-radius: 5px; /* Rounded corners */
+  padding: 0.5rem; /* Padding for button */
+  cursor: pointer; /* Pointer cursor for button */
+  margin-top: 1rem; /* Space above close button */
+  transition: background 0.3s; /* Transition for hover effect */
+}
+
+.close-btn:hover {
+  background: rgb(20, 60, 64); /* Darker shade on hover */
+}

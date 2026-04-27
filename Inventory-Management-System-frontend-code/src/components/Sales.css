@@ -1,0 +1,106 @@
+.filter-button{
+  background-color:  #4aa7ad;
+
+}
+.filter-button:hover{
+  background-color:  #126d74;
+
+}
+.clear-button{
+  background-color: #4aa7ad;
+}
+.clear-button:hover{
+  background-color: #126d74;
+}
+.bill-button{
+  background-color:  #4aa7ad;
+}
+.bill-button:hover{
+  background-color:  #126d74;
+}
+.sales {
+  padding: 20px;
+  max-width: 1000px; /* Increased for better spacing */
+  margin: 0 auto;
+}
+
+.bills-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  table-layout: fixed; /* Added for consistent column widths */
+}
+
+.bills-table th,
+.bills-table td {
+  padding: 12px 15px; /* Uniform padding */
+  text-align: center;
+  vertical-align: middle;
+  border-bottom: 1px solid #ddd;
+  white-space: nowrap; /* Prevent text wrapping */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Column width definitions */
+.bills-table th:nth-child(1),
+.bills-table td:nth-child(1) { /* Bill # */
+  width: 15%;
+}
+
+.bills-table th:nth-child(2),
+.bills-table td:nth-child(2) { /* Customer */
+  width: 25%;
+}
+
+.bills-table th:nth-child(3),
+.bills-table td:nth-child(3) { /* Date */
+  width: 20%;
+}
+
+.bills-table th:nth-child(4),
+.bills-table td:nth-child(4) { /* Total */
+  width: 20%;
+}
+
+.bills-table th:nth-child(5),
+.bills-table td:nth-child(5) { /* Actions */
+  width: 20%;
+}
+
+.bills-table th {
+  background-color:#70d3da;
+  color: white;
+  font-weight: 600;
+  padding: 15px; /* Increased header padding */
+}
+
+/* Remove conflicting rules */
+.bills-table td .date,
+.bills-table td:nth-child(2) {
+  padding-left: 0 !important;
+  left: 0;
+  position: static;
+}
+
+/* Keep date filter styling */
+.date-filter {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .bills-table {
+    display: block;
+    overflow-x: auto;
+  }
+  
+  .bills-table th,
+  .bills-table td {
+    white-space: normal; /* Allow wrapping on mobile */
+    min-width: 120px;
+  }
+}

@@ -1,0 +1,148 @@
+/* EmployeeManagement.css */
+/* EmployeeManagement.css */
+.employee-management{
+    margin-top: 50px;
+}
+  .search-input2 {
+    padding: 0.5rem 1rem; /* Add horizontal padding for better spacing */
+    border: 1px solid #ccc; /* Light border */
+    border-radius: 4px; /* Rounded corners */
+    margin-right: 1rem; /* Space to the right */
+    width: 250px; /* Set a fixed width for the input */
+    font-size: 1rem; /* Font size for better readability */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for focus effects */
+    overflow: hidden;
+    
+}
+
+/* Add a background color */
+.search-input2 {
+    background-color: #f9f9f9; /* Light background color */
+}
+ 
+/* Focus effect */
+.search-input2:focus {
+    border-color: #1b5a5e; /* Change border color on focus */
+    box-shadow: 0 0 5px rgba(27, 90, 94, 0.5); /* Subtle shadow effect */
+    outline: none; /* Remove default outline */
+}
+
+/* Placeholder styling */
+.search-input2::placeholder {
+    color: #aaa; /* Placeholder text color */
+    opacity: 1; /* Ensure full opacity */
+    font-style: italic; /* Italic style for placeholder */
+}
+  .new-emp {
+    background: #1b5a5e; /* Background color for buttons */
+    color: white; /* Text color */
+    border: none; /* Remove default border */
+    border-radius: 8px; /* Rounded corners */
+    padding: 0.5rem 1rem; /* Padding inside the button */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s, transform 0.2s; /* Smooth transitions */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  }
+  
+  .new-emp:hover {
+    background-color: #005f5f; /* Darker shade on hover */
+    transform: translateY(-2px); /* Lift effect on hover */
+  }
+  
+ /* EmployeeManagement.css */
+
+/* Add a container for the table */
+.table-container {
+    height: 500px; /* Set a fixed height for the container */
+    overflow-y: auto; /* Enable vertical scrolling */
+    overflow-x: hidden; /* Hide horizontal scrollbar */
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+  
+  th, td {
+    padding: 1rem;
+    text-align: left;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  th {
+    background: #f3f4f6;
+    font-weight: 600;
+    color: #4b5563;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  /* Define column widths */
+  th:nth-child(1), td:nth-child(1) { width: 10%; } /* ID column */
+  th:nth-child(2), td:nth-child(2) { width: 25%; } /* Name column */
+  th:nth-child(3), td:nth-child(3) { width: 35%; } /* Email column */
+  th:nth-child(4), td:nth-child(4) { width: 15%; } /* Contact column */
+  th:nth-child(5), td:nth-child(5) { width: 15%; } /* Role column */
+  th:nth-child(6), td:nth-child(6) { width: 15%; } /* Actions column */
+  
+  /* Edit and delete button styles */
+  .edit-button {
+    background: white; /* Set background color to white */
+    border: none; /* Remove default border */
+    padding: 0.5rem;
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background 0.3s, color 0.3s; /* Smooth transition */
+  }
+  
+  .edit-button:hover {
+    background: #f0f0f0; /* Light gray background on hover */
+  }
+  
+  .delete-button {
+    background: white; /* Set background color to white */
+    border: none; /* Remove default border */
+    padding: 0.5rem;
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background 0.3s, color 0.3s; /* Smooth transition */
+  }
+  
+  .delete-button:hover {
+    background: #f0f0f0; /* Light gray background on hover */
+  }
+  
+  /* Loading and error states */
+  .loading {
+    padding: 2rem;
+    text-align: center;
+    color: #3b82f6;
+    font-weight: 500;
+  }
+  
+  .error {
+    padding: 1.5rem;
+    margin: 1rem;
+    background: #fee2e2;
+    color: #dc2626;
+    border-radius: 8px;
+    text-align: center;
+  }
+  button:hover {
+    background: #f0f0f0; /* Light gray background on hover */
+  }
+  
+  button:focus {
+    outline: none; /* Remove default focus outline */
+  }
+  
+  /* Specific styles for edit and delete buttons */
+  .edit-button2 {
+    color: black; /* Black color for edit icon */
+    background-color: white;
+  }
+  
+  .delete-button2 {
+    color: red; /* Red color for delete icon */
+    background-color: white;
+  }

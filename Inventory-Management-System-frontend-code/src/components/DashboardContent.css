@@ -1,0 +1,75 @@
+.dashboard-content1 {
+    margin-top: 70px;
+    padding: 1rem;
+}
+
+.reports {
+    display: flex;
+    gap: 2.0rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Base card style */
+.reports button {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 1rem;
+    height: 160px;
+    width: 220px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Hover effect */
+.reports button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Background images */
+.reports button:nth-child(1) {
+    background-image: url('assets/images/product_bg.png');
+}
+.reports button:nth-child(2) {
+    background-image: url('assets/images/graph_bg.jpg');
+}
+.reports button:nth-child(3) {
+    background-image: url('assets/images/deadline_bg.jpg');
+}
+
+/* Colored overlays on top of images */
+.reports button::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 10px;
+    z-index: 0;
+    opacity: 0.7; /* Adjust to control image visibility */
+}
+
+/* Specific tint colors */
+.reports button:nth-child(1)::before {
+    background-color: rgba(0, 188, 212, 0.7); /* Teal */
+}
+
+.reports button:nth-child(2)::before {
+    background-color: rgba(76, 175, 80, 0.7); /* Green */
+}
+
+.reports button:nth-child(3)::before {
+    background-color: rgba(244, 67, 54, 0.7); /* Red */
+}
+
+.reports button span {
+    position: relative;
+    z-index: 1;
+}

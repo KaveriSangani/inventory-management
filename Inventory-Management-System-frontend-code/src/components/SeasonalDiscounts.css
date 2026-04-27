@@ -1,0 +1,60 @@
+.seasonal-section {
+    background: #ddd;
+    margin-top: 30px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.seasonal-type {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.seasonal-type button {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    background: #f5f5f5;
+}
+
+.seasonal-type button.active {
+    background: #1890ff;
+    color: white;
+    border-color: #1890ff;
+}
+
+.custom-season {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.predefined-seasons select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.season-dates {
+    color: #666;
+    font-size: 0.9em;
+}
+.loading-indicator {
+    padding: 20px;
+    text-align: center;
+    font-size: 1.2em;
+    color: #666;
+}
+
+.no-results {
+    padding: 20px;
+    text-align: center;
+    font-size: 1.2em;
+    color: #888;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    margin: 20px;
+}

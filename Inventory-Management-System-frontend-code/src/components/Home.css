@@ -1,0 +1,353 @@
+
+/* Base Styles */
+.home-container {
+  height: 130vh;
+  /* width:100%; */
+  display: flex;
+  flex-direction: column;
+  /* background: linear-gradient(to bottom right, #f8fafc, #f0f9ff); */
+  background: linear-gradient(rgba(0,0,0,0.5),#419a91),url(Home.jpg);
+  background-size: cover;
+  background-position: center;
+  /* width: 100vw; */
+}
+
+/* Header Styles */
+.nav-header {
+  /* background: linear-gradient(to right, #2563eb, #3b82f6); */
+  /* background: linear-gradient(to right, #002f6c); */
+  background-color: #134447;
+  box-shadow: 0 4px 6px -1px rgba(249, 248, 248, 0.1);
+  padding: 0 1rem;
+}
+
+.nav-content {
+  width:90%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 4rem;
+}
+/* Add to your Home.css */
+
+.logo-img {
+height: 60px; /* Adjust based on your logo's aspect ratio */
+width: auto; 
+padding-top: 15px;/* Maintain aspect ratio */
+}
+
+/* If you want to keep the text as fallback */
+.logo {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+/* If you want to hide the text when logo is present */
+.logo-text {
+display: none;
+}
+
+/* If you need to adjust the nav bar height to accommodate logo */
+.nav-content {
+height: 70px; /* Adjust as needed */
+color:white;
+}
+
+
+.logo span {
+  color: #fde047;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-link {
+  color: white;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #fde047;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #fde047;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.login-button {
+  background: white;
+  color: #62eed0;
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.login-button:hover {
+  background: #fde047;
+  color: #dde0e9;
+  transform: scale(1.05);
+}
+
+/* Main Content Styles */
+.main-content {
+  flex: 1;
+  height: 70%;
+  padding: 2rem 0;
+}
+
+.content-wrapper {
+  width: 90%;
+  margin: 0 auto;
+  /* height: 500%; */
+  padding: 0 0.5rem;
+}
+.text {
+  position: absolute;
+  top: 25%;
+  left: 10%;
+  width: 80%; /* Adjust for responsiveness */
+  max-width: 700px; /* Maximum width */
+  padding: 0px;
+  color: #fff;
+
+}
+
+.main-text {
+  margin-bottom: 0px;
+}
+
+.main-text h3 {
+  font-size: 2.5rem; /* Responsive font size */
+  margin-top: 0%;
+  margin-bottom:1px;
+}
+
+.main-text h1 {
+  font-size: 4rem; 
+  font-weight: bold;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  padding-right: 520px;
+
+} 
+.main-content {
+  flex: 1;
+  height: 70%; /* Adjust as needed */
+  padding: 2rem 0;
+  background: url('assests/images/Home.jpg') no-repeat center center; /* Add your background image */
+  background-size: cover; /* Cover the entire area */
+  color: white; /* Change text color for better contrast */
+}
+
+.content-wrapper {
+  width: 90%;
+  margin: 0 auto;
+  padding: 0 0.5rem;
+}
+
+.text {
+  position: absolute;
+  top: 25%;
+  left: 10%;
+  width: 80%; /* Adjust for responsiveness */
+  max-width: 700px; /* Maximum width */
+  padding: 0px;
+}
+
+.main-text p {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.feature-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e2e8f0;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+  color: #1e293b;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.feature-card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* Footer Styles */
+.main-footer {
+  background: #134447;
+  color: white;
+  height: 20%;
+  padding: 1rem 0 0;
+  /* margin: 5px; */
+}
+
+.footer-content {
+  width: 90%;
+  height: 40px;
+  margin: 0 auto;
+  padding: 0 0.2rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.footer-section {
+  margin-bottom: 0.5rem;
+}
+
+.footer-logo {
+  font-size: 1.5rem;
+  color: #fde047;
+  margin-bottom: 0.5rem;
+}
+
+.footer-description {
+  color: #bfdbfe;
+  line-height: 1.6;
+}
+
+.footer-section h4 {
+  color: #fde047;
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.footer-section p {
+  color: #bfdbfe;
+  line-height: 1.2;
+  /* padding-bottom: 10px; */
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-links a {
+  color: #bfdbfe;
+  text-decoration: none;
+  font-size: 1.25rem;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #fde047;
+}
+
+.footer-bottom {
+  border-top: 1px solid #005f73;
+  /* background-color: #005f73; */
+  margin-top: 3.5rem;
+  padding: 0.2rem 0;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #93c5fd;
+}
+
+.footer-bottom a {
+  color: #93c5fd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom a:hover {
+  color: #fde047;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav-content {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem 0;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .main-image {
+    height: 18rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.75rem;
+  }
+  
+  .image-overlay {
+    padding: 1rem;
+  }
+  
+  .image-overlay h3 {
+    font-size: 1.25rem;
+  }
+}
